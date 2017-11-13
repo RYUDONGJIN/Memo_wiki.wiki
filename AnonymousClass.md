@@ -13,9 +13,7 @@ public class practice  {
 		
 		OuterClass oc2 = new OuterClass("Second");
 		Readable lc2 = oc2.create(2);
-		lc2.read();
-		
-		
+		lc2.read();	
 	}	
 }
 
