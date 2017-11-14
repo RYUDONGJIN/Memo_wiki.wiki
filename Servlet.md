@@ -5,8 +5,6 @@
 * 클라이언트의 요청에 동적으로 작동하고, 응답은 html을 이용.
 * java thread 이용하여 동작
 * MVC패턴에서 Controller로 이용.
-
-
 ***
 ```
 1. web.xml을 이용한 매핑
@@ -17,7 +15,6 @@
 2. 어노테이션을 이용한 매핑 
 @WebServlet("/")
 ```
-
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd" id="WebApp_ID" version="3.1">
@@ -51,7 +48,5 @@
 3. service(), doGet(), doPost() 호출 (요청시 매번)
 4. destroy() 호출 (마지막 한번_servlet 수정, 서버 재가동 등등)
 * ` 후처리 : @PreDestroy [destroy()실행 후]`
-
 ***
-
 ![](http://cfile6.uf.tistory.com/image/1977A80F4C2B3E31626E40)
