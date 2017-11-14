@@ -4,6 +4,8 @@
 * 리스너의 해달 메소드가 웹 어플리케이션의 시작과 종료시 호출
 * contextInitialized() , contextDestroyed()
 
+#### 실행 순서
+> contextInitialized() -> @PostConstruct -> init() -> doGet()/doPost() -> destroy() -> @PreDestroy -> contextDestroyed() 
 ```
   <listener>
   	<listener-class>com.javalec.ex.ContextListenerEx</listener-class>
