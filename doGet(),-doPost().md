@@ -41,7 +41,7 @@ protected void doPost(HttpServletRequest request, HttpServletResponse response) 
 		writer.println("<head>");
 		writer.println("</head>");
 		writer.println("<body>");
-		writer.println("<h1>POST방식입니다. doPost() 호츌");
+		writer.println("<h1>POST방식입니다. doPost() 호출</h1>");
 		writer.println("</body>");
 		writer.println("</html>");
 		
