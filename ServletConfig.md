@@ -33,3 +33,6 @@ getInitParameter() 메소드를 이용해서 값을 불러온다 (상속받은 �
    String pw = getInitParameter("pw");
    String path = getInitParameter("path");
 ```
+```
+@WebServlet(urlPatterns= {"/InitP"}, initParams= {@WebInitParam(name="id", value="aaaaa"), @WebInitParam(name="pw", value="9999")})
+```
