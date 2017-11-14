@@ -41,3 +41,11 @@
   </servlet-mapping>
 </web-app>
 ```
+***
+#### Servlet 라이프사이클(생명주기)
+* Servlet은 최초 요청시 객체가 만들어져 메모리에 로딩되고 이후 요청시에는 기존의 객체를 재활용.
+
+1. Servlet 객체 생성 (최초 한번)
+2. Init() 호출 (최초 한번)
+3. service(), doGet(), doPost() 호출 (요청시 매번)
+4. destroy() 호출 (마지막 한번_servlet 수정, 서버 재가동 등등)
