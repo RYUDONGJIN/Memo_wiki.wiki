@@ -51,3 +51,7 @@
 3. service(), doGet(), doPost() 호출 (요청시 매번)
 4. destroy() 호출 (마지막 한번_servlet 수정, 서버 재가동 등등)
 * ` 후처리 : @PreDestroy [destroy()실행 후]`
+
+***
+
+![](http://cfile6.uf.tistory.com/image/1977A80F4C2B3E31626E40)
