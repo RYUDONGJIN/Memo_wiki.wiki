@@ -1,5 +1,6 @@
 ## request 객체
-> 웹브라우저를 통해 서버에 어떤 정보를 요청하는 것을 request라고 한다. 이러한 정보는 request객체가 관리
+> 웹브라우저를 통해 서버에 어떤 정보를 요청하는 것을 request라고 한다. 이러한 정보는 request객체가 관리<br>
+> form 태그로 전달되는 페이지까지만 데이터 유효(Session의 필요성)
 
 #### Request 객체 관련 메소드
 * getContextPath() : 웹어플리케이션의 컨텍스트 패스를 얻는다. 
