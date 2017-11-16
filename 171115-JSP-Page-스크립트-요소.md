@@ -20,7 +20,7 @@
 * 표현식은 JSP페이지에서 자바의 System.out.println()과 유사하게 사용.
 * 데이터 출력을 할 때 주로 사용
 
-#### 액션태그 <jsp:action> </jsp:action>
+#### 액션태그 <<jsp:action>> </jsp:action>
 * 자바빈 연결
 
 #### 주석 <%-- --%>
