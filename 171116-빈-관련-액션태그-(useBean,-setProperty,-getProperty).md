@@ -7,12 +7,12 @@
 #### setProperty
 * 프로퍼티의 값을 세팅할 때 사용
 ```
-<jsp:setProperty>
+<jsp:setProperty name="student" property="name" value="홍길동"/>
 ```
 #### getProperty
-* 프로퍼티의 값을 얻어낼 때 사용
+* 프로퍼티의 값을 가져올 때 사용
 ```
-<jsp:getProperty>
+<jsp:getProperty name="student" property="name" />
 ```
 #### Scope
 * page : 생성된 페이지 내에서만 사용 가능.
