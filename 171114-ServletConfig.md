@@ -34,5 +34,10 @@ getInitParameter() 메소드를 이용해서 값을 불러온다 (상속받은 �
    String path = getInitParameter("path");
 ```
 ```
-@WebServlet(urlPatterns= {"/InitP"}, initParams= {@WebInitParam(name="id", value="aaaaa"), @WebInitParam(name="pw", value="9999")})
+@WebServlet(urlPatterns = {"/ServletInitParamEx02"},
+		initParams = {@WebInitParam(name="id", value="starwars"),
+				@WebInitParam(name="pw", value="MaytheForcebeWithYou"),
+				@WebInitParam(name="path", value="C:\\CodeLab\\workspace_jsp")
+				
+		})
 ```
