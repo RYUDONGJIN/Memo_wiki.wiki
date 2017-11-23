@@ -25,10 +25,12 @@
 ```
 * setAttribute() : 세션에 데이터를 저장
 * getAttribute() : 세션에서 데이터를 얻는다
-* getAttributeNames() : 세션에 저장되어 있는 모든 데이터릐 이름(유니크한 키값)을 얻는다.
+* getAttributeNames() : 세션에 저장되어 있는 모든 데이터의 이름(유니크한 키값)을 Enumeration 객체 타입으로 리턴
 * getId() : 자동 생성된 세션의 유니크한 아이디를 얻는다.
 * isNew() : 세션이 최초 생성되었는지, 이전에 생성된 세션인지를 구분
+* setMaxInactiveInterval() : 세션을 유지하기 위한 세션 유지시간을 초단위로 설정
 * getMaxInactiveInterval() : 세션의 유효시간을 얻는다. 가장 최근 요청시점을 기준으로 카운트
 * removeAttribute() : 세션에서 특정 데이터를 제거
 * invalidate() : 세션의 모든 데이터를 삭제
+* getCreationTime() : 현재 세션이 생성된 시간까지 경과한 시간을 계산하여 리턴
 ```
