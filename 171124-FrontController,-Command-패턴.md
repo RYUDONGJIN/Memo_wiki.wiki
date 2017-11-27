@@ -11,13 +11,13 @@
 요청3 ---|
 ```
 ```
-<a href="insert.do2">insert</a>
-<hr />
-<a href="http://localhost:8181<%=request.getContextPath()%>/update.do2">update</a>
-<hr />
-<a href="http://localhost:8181/loginForm/select.do2">select</a>
-<hr />
-<a href="<%=request.getContextPath()%>/delete.do2">delete</a>
+	<a href="insert.do2">insert</a>
+	<hr />
+	<a href="http://localhost:8181<%=request.getContextPath()%>/update.do2">update</a>
+	<hr />
+	<a href="http://localhost:8181/loginForm/select.do2">select</a>
+	<hr />
+	<a href="${pageContext.request.contextPath}/delete.do2">delete</a>
 ```
 ```
 private void actionDo(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
