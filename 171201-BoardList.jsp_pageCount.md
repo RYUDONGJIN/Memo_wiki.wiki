@@ -123,3 +123,35 @@
 </body>
 </html>
 ```
+```
+page Ex
+총 게시글이 : 184개 
+int pageSize=10;
+String pageNum = 1
+int count = 0; //전체 글의 갯수를 저장하는 변수
+int number = 184; //페이지 넘버링 변수 = count - (currentPage -1) * pageSize;
+int currentPage = 1
+count = 184
+int startRow=1 = (currentPage-1)*pageSize+1;
+int endRow=10 = currentPage * pageSize;
+int pageCount=19 = count / pageSize + (count%pageSize == 0 ? 0 : 1);
+int startPage = 1;
+int pageBlock = 10;
+int endPage=10 = startPage+pageBlock-1;
+1 2 3 4 5 6 7 8 9 10 [다음] 다음을 누르면 startPage=1+10=11 되서 다시 처음으로 넘어감
+
+총 게시글이 : 184개 
+int pageSize=10;
+String pageNum = 11
+int count = 0; //전체 글의 갯수를 저장하는 변수
+int number = 84; //페이지 넘버링 변수 = count - (currentPage -1) * pageSize;
+int currentPage = 11
+count = 184
+int startRow=101 = (currentPage-1)*pageSize+1;
+int endRow=110 = currentPage * pageSize;
+int pageCount=19 = count / pageSize + (count%pageSize == 0 ? 0 : 1);
+int startPage = 11;
+int pageBlock = 10;
+int endPage=19 = startPage+pageBlock-1;
+[이전] 11 12 13 14 15 16 17 18 19 
+```
