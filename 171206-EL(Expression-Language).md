@@ -25,6 +25,14 @@
 	pageContext.setAttribute("page_name", "page_value");
 	request.setAttribute("request_name", "request_value");
 %>
+<%
+	String id = request.getParameter("id");
+	String pw = request.getParameter("pw");
+%>
+	아이디 : <%= id %> <br />
+	비밀번호 : <%= pw %>
+	
+	<hr />
 	아이디 : ${ param.id } <br />
 	비밀번호 : ${ param.pw } <br />
 	<!-- 같은 표기 방법임 -->
