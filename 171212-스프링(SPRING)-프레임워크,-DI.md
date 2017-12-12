@@ -4,3 +4,5 @@
 
 ### 이클립스에 스프링 플로그인 설치 (Spring Tool Suite)
 * help에서 eclipse MarketPlace 에서 sts 검색해서 다운로드
+### DI(Dependency Injection)와 IOC컨테이너
+* 부품을 생성하고 조립하는 라이브러리 집합체
