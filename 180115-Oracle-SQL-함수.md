@@ -10,6 +10,7 @@
 ***
 ## 문자 처리 함수
 * LOWER : 소문자로 변환
+> SELECT UPPER('welcome') FROM dual;
 * UPPER : 대문자로 변환
 * INITCAP : 첫 글자만 대문자로 나머지 글자는 소문자로 변환
 * CONCAT : 문자의 값을 연결
@@ -17,3 +18,9 @@
 * SUBSTRB : 문자를 잘라 추출
 * LENGTH : 문자의 길이를 반환
 * LENGTHB : 문자의 길이를 반환
+* LPAD, RPAD : 입력 받은 문자열과 기호를 정렬하여 특정 길이의 문자열로 반환
+* TRIM : 잘라내고 남은 문자를 표시
+* CONVERT : CHAR SET 을 변환
+* CHR : ASCII 코드 값으로 변환
+* ASCII : ASCII 코드 값을 문자로 변환
+* REPLACE : 문자열에서 특정 문자를 변경
