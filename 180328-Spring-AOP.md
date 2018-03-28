@@ -17,6 +17,10 @@
 * 의존 설정(pom.xml)
 * @Aspect 어노테이션을 이용한 Aspect클래스 제작
 * XML파일에 <aop:aspectj-autoproxy/> 설정
+### AspectJ Pointcut 표현식
+* @Pointcut("execution(public void get*(..))") 
+* @Pointcut("within(com.javalec.ex.*)")
+* @Pointcut("bean(student)")
 ### Student.java
 ```
 package com.javalec.ex;
