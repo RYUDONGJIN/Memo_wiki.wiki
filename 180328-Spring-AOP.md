@@ -1,3 +1,22 @@
+## AOP(Aspect Oriented Programing) 
+* 상속을 통한 방법에 한계가 있어서 등장, 핵심기능과 공통 기능을 분리 시켜놓고, 공통 기능을 필요로 하는 핵심 기능들에서 사용하는 방식
+* 공통 기능을 핵심 기능과 분리해놓고, 공통 기능 중에서 핵심 기능에 적용하고자 하는 부분에 적용하는 것
+* 트랜잭션, 로깅, 보안과 같은 엔터프라이즈 서비스를 적용하고 깔끔한 코드를 유지
+* Aspect : 공통 기능
+* Advice : Aspect의 기능 자체
+* Joinpoint : Advice를 적용해야 되는 부분(ex.필드, 메소드) 
+* Pointcut : Joinpoint의 부분으로 실제로 Advice가 적용된 부분
+* Weaving : Advice를 핵심 기능에 적용하는 행위
+### Advice 종류
+* <aop:around> : 메소드 실행 전/후 및 exception 발생시 advice 실행
+* <aop:before> : 메소드 실행 전에 advice 실행
+* <aop:after-returning> : 정상적으로 메소드 실행 후에 advice 실행
+* <aop:after-throwing> : 메소드 실행 중 exception 발생시 advice 실행
+* <aop:after> : 메소드 실행 중 exception이 발생하여도 advice 실행
+### @Aspect를 이용한 AOP구현
+* 의존 설정(pom.xml)
+* @Aspect 어노테이션을 이용한 Aspect클래스 제작
+* XML파일에 <aop:aspectj-autoproxy/> 설정
 ### LogAop.java
 ```
 package com.javalec.ex;
